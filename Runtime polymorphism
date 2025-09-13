@@ -1,0 +1,48 @@
+// Base class
+class Animal {
+    void makeSound() {
+        System.out.println("Some generic animal sound");
+    }
+}
+
+// Subclass Dog
+class Dog extends Animal {
+    @Override
+    void makeSound() {
+        System.out.println("Dog barks");
+    }
+}
+
+// Subclass Cat
+class Cat extends Animal {
+    @Override
+    void makeSound() {
+        System.out.println("Cat meows");
+    }
+}
+
+// Subclass Cow
+class Cow extends Animal {
+    @Override
+    void makeSound() {
+        System.out.println("Cow moos");
+    }
+}
+
+// Main class
+public class AnimalSoundDemo {
+    public static void main(String[] args) {
+        // Runtime polymorphism: Parent reference, child object
+
+        Animal myAnimal;
+
+        myAnimal = new Dog();  // Dog is-a Animal
+        myAnimal.makeSound();  // Output: Dog barks
+
+        myAnimal = new Cat();  // Cat is-a Animal
+        myAnimal.makeSound();  // Output: Cat meows
+
+        myAnimal = new Cow();  // Cow is-a Animal
+        myAnimal.makeSound();  // Output: Cow moos
+    }
+}
